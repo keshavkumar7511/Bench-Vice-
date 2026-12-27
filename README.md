@@ -9,10 +9,6 @@ screw-operated bench vice using SOLIDWORKS.
 The mechanism converts rotational motion into linear motion
 to clamp and hold workpieces during manufacturing operations.
 
-## 🎬 Exploded View Animation
-
-![Bench Vice Animation]
-
 ## ⚙️ Components
 
 | S.No. | Component |
